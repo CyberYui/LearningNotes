@@ -55,7 +55,6 @@
 - [[NginxDeployNotes]] · 通过域名访问 Nginx 站点
 - [[DockerUsing]] · Docker 和虚拟化
 - [[dockerPush]] · Docker 镜像推送
-- [[Maven]] · Maven 相关知识
 
 ## 数据与 AI
 
