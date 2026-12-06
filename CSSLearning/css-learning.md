@@ -159,7 +159,7 @@ p { color: red !important; }  /* 强制最高 (不推荐) */
 - 盒模型组成: content → padding → border → margin
 - box-sizing: content-box vs border-box
 - margin 合并 (外边距折叠)
-- → 搭配 [[HtmlLearning#form-tags]]、[[HtmlLearning#table-tags]] 使用
+- → 搭配 [[HtmlLearning/form-tags|表单标签]]、[[HtmlLearning/table-tags|表格标签]] 使用
 
 ### CSS 视觉表现 (css-visual) [[css-visual]]
 
@@ -176,7 +176,7 @@ p { color: red !important; }  /* 强制最高 (不推荐) */
 - Grid 布局 (常用): 二维布局
 - 定位: relative、absolute、fixed、sticky
 - 浮动: float 与清除浮动
-- → 搭配 [[HtmlLearning#semantic-tags]] 构建页面结构
+- → 搭配 [[HtmlLearning/semantic-tags|语义化标签]] 构建页面结构
 
 ### CSS 响应式设计 (css-responsive) [[css-responsive]]
 
@@ -184,7 +184,7 @@ p { color: red !important; }  /* 强制最高 (不推荐) */
 - 媒体查询: @media 语法与断点设置
 - 响应式单位: rem、vw、vh、%
 - 移动优先设计策略
-- → 搭配 [[HtmlLearning#other-tags]] 中的 `<meta>` 标签使用
+- → 搭配 [[HtmlLearning/other-tags|其他标签]] 中的 `<meta>` 标签使用
 
 ### CSS 动画与交互 (css-animation) [[css-animation]]
 
